@@ -1,0 +1,27 @@
+#Parte 1: Lógica Principal e Backend
+☐ Estruturar o volante: Criar a lógica de aleatoriedade
+☐ Implementar a seleção de números: Permitir que uma aposta possa ter de 6 a 20 números selecionados.
+☐ Criar a função de cálculo de preço: Desenvolver a lógica que consulta a tabela de preços e retorna o valor correto da aposta com base na quantidade de números.
+☐ Desenvolver a função "Surpresinha": Criar um gerador de números aleatórios que monta um jogo para o usuário.
+☐ Criar o simulador de sorteio: Desenvolver a função que sorteia 6 números únicos e aleatórios para representar o resultado oficial.
+☐ Implementar a verificação de acertos: Criar a lógica que compara um jogo apostado com os números sorteados e identifica se foi uma Quadra, Quina ou Sena.
+
+#Parte 2: Interface do Usuário (Frontend)
+☐ Desenvolver o volante virtual: Criar o componente visual da grade com os 60 números, tornando-a clicável.
+☐ Adicionar feedback visual: Fazer com que os números selecionados no volante mudem de cor ou estilo.
+☐ Botão para a função "Surpresinha".
+☐ Campo para inserir a quantidade de jogos a simular (até 1000).
+☐ Botão principal "Simular Jogo(s)".
+☐ Exibir o preço em tempo real: Mostrar o custo do jogo na tela, atualizando-o a cada número adicionado ou removido.
+☐ Área de destaque para mostrar os 6 números sorteados.
+☐ Tabela ou lista para exibir os jogos simulados e seus respectivos resultados (acertos e prêmio).
+
+#Parte 3: Funcionalidade de Simulação em Massa
+☐ Implementar o loop de simulação: Criar a função que executa a simulação de sorteio até 1000 vezes.
+☐ Coletar e agregar os resultados: Armazenar os resultados de cada simulação (quantas Quadras, Quinas e Senas) para exibição.
+☐ Otimizar o desempenho: Garantir que a simulação de 1000 jogos seja rápida e não trave o navegador.
+
+#Parte 4: Qualidade e Finalização
+☐ Tornar o layout responsivo: Ajustar a interface para que funcione bem em celulares, tablets e desktops.
+☐ Realizar testes de usabilidade: Verificar se o fluxo de uso é simples e intuitivo.
+☐ Revisar todos os textos e instruções: Garantir que todas as informações na tela estejam claras para o usuário.

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 1. Use um modelo de box-sizing mais intuitivo em tudo. */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remova a margem e o preenchimento padrão da maioria dos elementos. */
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Remova os estilos de lista em elementos <ul> e <ol> com uma classe. */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* 5. Torne as imagens mais fáceis de trabalhar. */
+img, picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* 6. Faça com que os elementos de formulário herdem a fonte. */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 7. Remova todas as decorações e aparências padrão de botões e links. */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* 8. Remova o outline padrão (LEIA A SEÇÃO DE ACESSIBILIDADE ABAIXO!). */
+input:focus,
+button:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
